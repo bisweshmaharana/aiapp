@@ -1,10 +1,10 @@
-# Odia Government Scheme Voice Assistant
+# Hindi Government Scheme Voice Assistant
 
-Voice-first agentic AI system that helps users identify and apply for government welfare schemes in Odia language.
+Voice-first agentic AI system that helps users identify and apply for government welfare schemes in Hindi language.
 
 ## Features
 
-- **Voice-First Interaction**: Complete voice input/output in Odia
+- **Voice-First Interaction**: Complete voice input/output in Hindi
 - **Agentic Decision Making**: Planner → Executor → Evaluator loop
 - **Tool Usage**: Eligibility checking and scheme information retrieval
 - **Conversation Memory**: Persistent user information with contradiction detection
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 ## Project Structure
 
 ```
-odia_agent/
+hindi_agent/
 ├── main.py                 # Entry point
 ├── config.py              # Configuration
 ├── agent_core.py          # Planner-Executor-Evaluator loop
@@ -65,8 +65,8 @@ python main.py
 
 ### Interaction Flow
 
-1. System greets you in Odia
-2. Speak your request in Odia (e.g., "ମୁଁ ସରକାରୀ ଯୋଜନା ପାଇଁ ଆବେଦନ କରିବାକୁ ଚାହୁଁଛି")
+1. System greets you in Hindi
+2. Speak your request in Hindi
 3. Agent asks for required information (age, income, occupation, etc.)
 4. Provide information when prompted
 5. Agent identifies eligible schemes and provides details
@@ -117,7 +117,7 @@ print(sd.query_devices())
 
 ### gTTS Language Support
 
-gTTS supports Odia (language code: 'or'). If issues occur, check internet connection as gTTS requires online access.
+gTTS supports Hindi (language code: 'or'). If issues occur, check internet connection as gTTS requires online access.
 
 ## Logging
 
