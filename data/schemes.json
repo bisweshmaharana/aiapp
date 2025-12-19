@@ -1,0 +1,228 @@
+{
+  "schemes": [
+    {
+      "id": "PM_KISAN",
+      "name": "प्रधानमंत्री किसान सम्मान निधि",
+      "name_en": "PM-KISAN",
+      "description": "किसानों को वार्षिक वित्तीय सहायता",
+      "benefits": "साल में ₹6000 तीन किस्तों में",
+      "eligibility": {
+        "land_ownership": false,
+        "income_max": null,
+        "age_min": 18,
+        "age_max": null
+      },
+      "application_steps": [
+        "नजदीकी CSC केंद्र जाएं",
+        "आधार कार्ड और जमीन के कागजात लेकर जाएं",
+        "आवेदन फॉर्म भरें",
+        "बैंक खाता विवरण प्रदान करें"
+      ],
+      "url": "https://www.digitalindia.gov.in/initiative/pm-kisan/"
+    },
+    {
+      "id": "PM_JAY",
+      "name": "प्रधानमंत्री जन आरोग्य योजना",
+      "name_en": "Pradhan Mantri Jan Arogya Yojana",
+      "description": "5 लाख रुपये तक का मुफ्त इलाज",
+      "benefits": "₹5 लाख स्वास्थ्य बीमा",
+      "eligibility": {
+        "income_max": 500000,
+        "occupation": [
+          "kisan",
+          "farmer",
+          "worker",
+          "labourer",
+          "unorganized",
+          "किसान",
+          "खेतिहर"
+        ],
+        "state": "भारत"
+      },
+      "application_steps": [
+        "अस्पताल में आरोग्य मित्र से मिलें",
+        "राशन कार्ड या आधार कार्ड दिखाएं",
+        "पात्रता जांचें"
+      ],
+      "url": "https://nha.gov.in/PM-JAY"
+    },
+    {
+      "id": "MADHU_BABU_PENSION",
+      "name": "वृद्धावस्था पेंशन योजना",
+      "name_en": "Old Age Pension",
+      "description": "बुजुर्गों, विधवाओं और विकलांगों के लिए पेंशन",
+      "benefits": "मासिक ₹500-900 पेंशन",
+      "eligibility": {
+        "age_min": 60,
+        "income_max": 24000,
+        "state": "भारत",
+        "categories": [
+          "बुजुर्ग",
+          "विधवा",
+          "विकलांग"
+        ]
+      },
+      "application_steps": [
+        "ग्राम पंचायत कार्यालय जाएं",
+        "आयु प्रमाण पत्र जमा करें",
+        "आय प्रमाण पत्र जमा करें",
+        "बैंक पासबुक की कॉपी दें"
+      ],
+      "url": "https://socialwelfare.delhi.gov.in"
+    },
+    {
+      "id": "DELHI_ELECTRICITY",
+      "name": "दिल्ली बिजली सब्सिडी",
+      "name_en": "Delhi Electricity Subsidy",
+      "description": "200 यूनिट तक मुफ्त बिजली",
+      "benefits": "जीरो बिल",
+      "eligibility": {
+        "state": "delhi",
+        "location": "delhi",
+        "income_max": null
+      },
+      "application_steps": [
+        "Ask for subsidy"
+      ],
+      "url": "https://power.delhi.gov.in"
+    },
+    {
+      "id": "MOHALLA_CLINIC",
+      "name": "आम आदमी मोहल्ला क्लिनिक",
+      "name_en": "Aam Aadmi Mohalla Clinic",
+      "description": "मुफ्त स्वास्थ्य जांच और दवाएं",
+      "benefits": "मुफ्त इलाज",
+      "eligibility": {
+        "state": "delhi",
+        "location": "delhi"
+      },
+      "url": "https://delhi.gov.in"
+    },
+    {
+      "id": "KALIA_YOJANA",
+      "name": "कालिया योजना",
+      "name_en": "KALIA Yojana",
+      "description": "किसान और भूमिहीन कृषि मजदूरों के लिए सहायता",
+      "benefits": "खेती के लिए ₹25000 और आजीविका के लिए ₹12500",
+      "eligibility": {
+        "occupation": [
+          "किसान",
+          "कृषि मजदूर"
+        ],
+        "state": "भारत",
+        "land_max_acres": 5,
+        "income_max": null
+      },
+      "application_steps": [
+        "ऑनलाइन पोर्टल पर जाएं",
+        "ऑनलाइन आवेदन भरें",
+        "जमीन के कागजात अपलोड करें",
+        "बैंक विवरण प्रदान करें"
+      ]
+    },
+    {
+      "id": "BSKY_HEALTH",
+      "name": "स्वास्थ्य बीमा योजना",
+      "name_en": "Health Insurance",
+      "description": "सभी परिवारों के लिए स्वास्थ्य बीमा",
+      "benefits": "वार्षिक ₹10 लाख स्वास्थ्य कवरेज",
+      "eligibility": {
+        "state": "भारत",
+        "income_max": 500000,
+        "age_min": 0,
+        "age_max": null
+      },
+      "application_steps": [
+        "नजदीकी सरकारी अस्पताल जाएं",
+        "राशन कार्ड लाएं",
+        "आधार कार्ड जमा करें",
+        "स्वास्थ्य कार्ड प्राप्त करें"
+      ]
+    },
+    {
+      "id": "SC_ST_SCHOLARSHIP",
+      "name": "SC/ST छात्रवृत्ति",
+      "name_en": "SC/ST Scholarship",
+      "description": "SC/ST छात्रों के लिए शिक्षा छात्रवृत्ति",
+      "benefits": "वार्षिक ₹10000-50000 शिक्षा सहायता",
+      "eligibility": {
+        "caste": [
+          "SC",
+          "ST"
+        ],
+        "student": true,
+        "income_max": 250000,
+        "age_min": 10,
+        "age_max": 35
+      },
+      "application_steps": [
+        "National Scholarship Portal पर पंजीकरण करें",
+        "जाति प्रमाण पत्र अपलोड करें",
+        "आय प्रमाण पत्र जमा करें",
+        "शिक्षा प्रमाण पत्र अपलोड करें"
+      ]
+    },
+    {
+      "id": "UJJWALA_YOJANA",
+      "name": "उज्ज्वला योजना",
+      "name_en": "Ujjwala Yojana",
+      "description": "महिलाओं को मुफ्त LPG कनेक्शन",
+      "benefits": "मुफ्त LPG कनेक्शन और पहली रिफिल",
+      "eligibility": {
+        "gender": [
+          "महिला"
+        ],
+        "income_max": 100000,
+        "age_min": 18,
+        "bpl_card": true
+      },
+      "application_steps": [
+        "नजदीकी LPG वितरक के पास जाएं",
+        "BPL कार्ड जमा करें",
+        "आधार और बैंक विवरण दें",
+        "फॉर्म भरकर जमा करें"
+      ]
+    },
+    {
+      "id": "MAMATA_YOJANA",
+      "name": "ममता योजना",
+      "name_en": "Mamata Yojana",
+      "description": "गर्भवती महिलाओं के लिए वित्तीय सहायता",
+      "benefits": "₹5000 दो किस्तों में",
+      "eligibility": {
+        "gender": [
+          "महिला"
+        ],
+        "pregnant": true,
+        "age_min": 18,
+        "age_max": 45,
+        "state": "भारत"
+      },
+      "application_steps": [
+        "नजदीकी आंगनवाड़ी केंद्र जाएं",
+        "गर्भावस्था प्रमाण पत्र जमा करें",
+        "आधार और बैंक विवरण दें",
+        "पंजीकरण फॉर्म भरें"
+      ]
+    },
+    {
+      "id": "AYUSHMAN_BHARAT",
+      "name": "आयुष्मान भारत योजना",
+      "name_en": "Ayushman Bharat",
+      "description": "गरीब परिवारों के लिए स्वास्थ्य बीमा",
+      "benefits": "वार्षिक ₹5 लाख स्वास्थ्य कवरेज",
+      "eligibility": {
+        "income_max": 100000,
+        "age_min": 0,
+        "age_max": null,
+        "bpl_card": true
+      },
+      "application_steps": [
+        "नजदीकी सरकारी अस्पताल जाएं",
+        "राशन कार्ड लाएं",
+        "आधार कार्ड जमा करें",
+        "आयुष्मान कार्ड बनवाएं"
+      ]
+    }
+  ]
+}
